@@ -16,11 +16,13 @@ S. No.	Item	Range	Quantity
 Zener diode – The diodes, which are designed to operate in the breakdown region. The other name is avalanche diode. There are two types of breakdown in these diodes, namely avalanche and Zener breakdown. In avalanche breakdown, the conduction in reverse bias is due to avalanche multiplication of charge carriers. In Zener diode, breakdown is due to direct rupture of covalent bonds because of strong electric field. The actual intensity of the electric field strength that produces Zener breakdown voltage determines the breakdown voltage.
 
 # Circuit diagram (forward and reverse bias)
-<img width="1078" height="1505" alt="image" src="https://github.com/user-attachments/assets/f29769ea-a141-4ab4-a664-20fd29485bcc" />
+<img width="970" height="1280" alt="WhatsApp Image 2026-12-10 at 8 34 38 AM" src="https://github.com/user-attachments/assets/4a50f2c2-b93a-45e9-936f-b6fce817a5f9" />
+
 
 
 # Simulation reference
-<img width="1096" height="780" alt="image" src="https://github.com/user-attachments/assets/35b50385-2c61-4a3f-a19e-18a1681b6f98" />
+<img width="914" height="1280" alt="WhatsApp Image 2026-12-10 at 8 34 41 AM" src="https://github.com/user-attachments/assets/f06cb7f7-0f5d-4de7-9ca5-0a5ce1393b13" />
+
 
 # Procedure
 # A. Forward Bias
@@ -40,15 +42,17 @@ Zener diode – The diodes, which are designed to operate in the breakdown regio
 7.	The reverse conduction region is extended to meet at a point. The value at this point is Vrb.
 
 # Observation Table
-<img width="1227" height="1600" alt="image" src="https://github.com/user-attachments/assets/d13674b7-67fb-44ab-9147-3bd48f6d4589" />
+<img width="989" height="1280" alt="WhatsApp Image 2026-12-10 at 8 34 42 AM" src="https://github.com/user-attachments/assets/1e052cfd-3c49-4cdf-960e-5396d606e8a6" />
+
 
 			
 # Formula
-<img width="423" height="225" alt="image" src="https://github.com/user-attachments/assets/38628aca-c131-4589-9d5b-30f94c0351c1" />
+<img width="1280" height="597" alt="WhatsApp Image 2026-12-10 at 8 34 41 AM (1)" src="https://github.com/user-attachments/assets/276ff8da-42cd-4a0f-8e42-f1196631a07b" />
+
 
 
 # Calculation
-<img width="1148" height="1567" alt="image" src="https://github.com/user-attachments/assets/699a98da-6bdf-413a-975a-12a4a37bcb77" />
+<img width="745" height="1280" alt="WhatsApp Image 2026-12-10 at 8 34 42 AM (1)" src="https://github.com/user-attachments/assets/31c66856-d2a5-4f1a-a885-69b106d70385" />
 
 
 # Result
